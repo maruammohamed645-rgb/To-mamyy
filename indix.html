@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رسالة لماما ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: Tahoma, Arial, sans-serif;
+  background: linear-gradient(135deg, #fff0f3, #f4dce8);
+  color: #684653;
+}
+
+.card {
+  width: 100%;
+  max-width: 600px;
+  padding: 35px 25px;
+  text-align: center;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 10px 35px #b47b9230;
+}
+
+.heart {
+  font-size: 45px;
+}
+
+h1 {
+  color: #b86f87;
+}
+
+p {
+  line-height: 2;
+}
+
+button {
+  background: #b86f87;
+  color: white;
+  border: none;
+  padding: 15px 28px;
+  border-radius: 30px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #99556e;
+}
+
+#message {
+  display: none;
+  margin-top: 25px;
+  padding: 20px;
+  background: #fff7f9;
+  border-radius: 18px;
+  text-align: right;
+  line-height: 2.2;
+  white-space: pre-line;
+}
+
+#message.show {
+  display: block;
+  animation: fade 1s ease;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div class="heart">❤️</div>
+
+  <h1>إلى ماما</h1>
+
+  <p>في كلام من القلب حابة أقولّهولك...</p>
+
+  <button onclick="openMessage()">
+    افتحي رسالتي يا ماما ❤️
+  </button>
+
+  <div id="message">
+
+يا ماما، أنا مش عايزة تكوني زعلانة مني، وآخر حاجة أتمناها إنك تحسي إني مش مقدّرة تعبك أو مش حاسة بيكي. يمكن ساعات طريقتي أو تصرفاتي بتوصلك إحساس غير اللي جوايا، بس والله إنتِ غالية عندي وزعلك بيفرق معايا.
+
+أنا عارفة إنك شيلتي كتير، وإن المسؤولية والضغوط غيروا فيكي حاجات كتير، بس نفسي متحسيش إنك لوحدك أو إن محدش شايف تعبك. أنا شايفاكي وبقدّرك بس مش عارفه أبين د اوي انا الفتره د كل حاجه بتعصبني غصب عني
+
+سامحيني لو زعلتك أو قصّرت في حقك، ومهما حصل  ووجودك في حياتي من أهم الحاجات عندي. بحبك يا ماما ❤️
+
+  </div>
+
+</div>
+
+<script>
+function openMessage() {
+  document.getElementById("message")
+    .classList.add("show");
+}
+</script>
+
+</body>
+</html>
